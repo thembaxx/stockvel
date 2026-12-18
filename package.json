@@ -24,7 +24,7 @@
     "@phosphor-icons/react": "^2.1.10",
     "@vercel/analytics": "^2.0.1",
     "drizzle-orm": "^0.45.4",
-    "motion": "^14.14.0",
+    "motion": "^15.0.2",
     "next": "^16.5.3",
     "postgres": "^4.3.0",
     "react": "^19.3.1",
