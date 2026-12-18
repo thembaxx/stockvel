@@ -8,4 +8,5 @@ overrides:
   "@neondatabase/auth-ui>better-call": 1.4.4
   "@react-email/render>html-to-text": 10.0.0
   "html-to-text>deepmerge-ts": 8.0.0
+  "vite@^6.4.0 || ^7.0.0 || ^8.0.0": 8.3.7
   zod: 4.6.7
